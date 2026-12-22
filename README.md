@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Bhavana Nagandla 👋
 
-<!--
-**Bhavana-003/Bhavana-003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech Graduate | Python Developer | AI/ML Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech Graduate
+- 💻 Interested in Software Development and Artificial Intelligence
+- 🐍 Programming: Python, Java
+- 🤖 Interests: Machine Learning and AI
+- 🌱 Currently improving my programming and development skills.
+- 🎯 Looking for entry-level opportunities in IT.
+
+### Technical Skills
+- **Languages:** Python, Java, SQL
+- **AI/ML:** Machine Learning, Data Analysis
+- **Tools:** Git, GitHub, VS Code
+- **Database:** MySQL
+
+### Projects
+Coming soon! 🚀
+
+### Connect With Me
+- LinkedIn: [My LinkedIn](https://linkedin.com/in/bhavananagandla4ab2a136b)
