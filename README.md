@@ -73,18 +73,10 @@ I'm a 2026 B.Tech graduate from **National Institute of Technology Andhra Prades
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight)
-
----
-
 ## 🤝 Connect With Me
 
 - 💼 LinkedIn: [Bhavana Nagandla](https://linkedin.com/in/bhavananagandla4ab2a136b)
-- 💻 GitHub: [My GitHub Profile](https://github.com/YOUR_GITHUB_USERNAME)
+- 💻 GitHub: [Bhavana-003](https://github.com/Bhavana-003)
 
 ---
 
