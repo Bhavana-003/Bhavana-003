@@ -21,4 +21,4 @@ Welcome to my GitHub profile!
 Coming soon! 🚀
 
 ### Connect With Me
-- LinkedIn: [My LinkedIn](https://linkedin.com/in/bhavananagandla4ab2a136b)
+- LinkedIn: https://linkedin.com/in/bhavananagandla4ab2a136b
